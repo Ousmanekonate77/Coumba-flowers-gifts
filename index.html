@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Coumba Flowers & Gifts : bouquets de fleurs, bouquets d'argent et cadeaux personnalisés au Mali.">
+    <title>Coumba Flowers & Gifts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#accueil" class="logo">
+        <span>🌹</span>
+        <div>
+            <strong>Coumba</strong>
+            <small>FLOWERS & GIFTS</small>
+        </div>
+    </a>
+
+    <button class="menu-button" id="menuButton">☰</button>
+
+    <nav id="navigation">
+        <a href="#accueil">Accueil</a>
+        <a href="#fleurs">Bouquets de fleurs</a>
+        <a href="#argent">Bouquets d'argent</a>
+        <a href="#cadeaux">Cadeaux</a>
+        <a href="#contact">Contact</a>
+      <a href="#videos">🎥 Nos vidéos</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="accueil">
+    <div class="hero-content">
+        <span class="tag">L'ÉLÉGANCE À CHAQUE OCCASION</span>
+        <h1>Offrez le bonheur<br>en toute élégance !</h1>
+        <p>
+            Des fleurs, des bouquets d'argent et des cadeaux
+            pour faire plaisir à ceux que vous aimez.
+        </p>
+        <a href="#fleurs" class="button">
+            Découvrir la boutique
+        </a>
+    </div>
+
+    <div class="hero-flower">💐</div>
+</section>
+
+<section class="section" id="fleurs">
+    <span class="tag">NOTRE COLLECTION</span>
+    <h2>Bouquets de fleurs</h2>
+    <p class="intro">Choisissez votre couleur préférée.</p>
+
+    <div class="grid">
+
+        <article class="product">
+            <div class="product-image red">🌹</div>
+            <h3>Bouquet rouge</h3>
+            <p>Passion et amour</p>
+            <button class="button order" data-name="Bouquet rouge">
+                Commander
+            </button>
+        </article>
+
+        <article class="product">
+            <div class="product-image pink">🌷</div>
+            <h3>Bouquet rose</h3>
+            <p>Tendresse et douceur</p>
+            <button class="button order" data-name="Bouquet rose">
+                Commander
+            </button>
+        </article>
+
+        <article class="product">
+            <div class="product-image yellow">🌻</div>
+            <h3>Bouquet jaune</h3>
+            <p>Joie et bonheur</p>
+            <button class="button order" data-name="Bouquet jaune">
+                Commander
+            </button>
+        </article>
+
+        <article class="product">
+            <div class="product-image white">🤍</div>
+            <h3>Bouquet blanc</h3>
+            <p>Pureté et élégance</p>
+            <button class="button order" data-name="Bouquet blanc">
+                Commander
+            </button>
+        </article>
+
+        <article class="product">
+            <div class="product-image purple">💜</div>
+            <h3>Bouquet violet</h3>
+            <p>Beauté et originalité</p>
+            <button class="button order" data-name="Bouquet violet">
+                Commander
+            </button>
+        </article>
+
+        <article class="product">
+            <div class="product-image multi">💐</div>
+            <h3>Bouquet multicolore</h3>
+            <p>Un mélange de couleurs</p>
+            <button class="button order" data-name="Bouquet multicolore">
+                Commander
+            </button>
+        </article>
+
+    </div>
+</section>
+
+<section class="section money-section" id="argent">
+    <span class="tag">CADEAUX ORIGINAUX</span>
+    <h2>Bouquets d'argent</h2>
+    <p class="intro">
+        Composez votre bouquet avec les billets CFA.
+    </p>
+
+    <div class="money-box">
+
+        <label for="denomination">Valeur de chaque billet</label>
+        <select id="denomination">
+            <option value="500">500 FCFA</option>
+            <option value="1000">1 000 FCFA</option>
+            <option value="2000">2 000 FCFA</option>
+            <option value="5000">5 000 FCFA</option>
+            <option value="10000">10 000 FCFA</option>
+        </select>
+
+        <label for="quantity">Nombre de billets</label>
+        <input id="quantity" type="number" min="1" max="100" value="10">
+
+        <label for="moneyColor">Couleur du bouquet</label>
+        <select id="moneyColor">
+            <option>Rouge</option>
+            <option>Rose</option>
+            <option>Jaune</option>
+            <option>Blanc</option>
+            <option>Violet</option>
+            <option>Multicolore</option>
+        </select>
+
+        <div class="total">
+            Montant des billets :
+            <strong id="totalAmount">5 000 FCFA</strong>
+        </div>
+
+        <p class="note">
+            Ce montant correspond uniquement aux billets,
+            hors frais de confection.
+        </p>
+
+        <button class="button" id="moneyOrder">
+            Commander mon bouquet
+        </button>
+
+    </div>
+</section>
+
+<section class="section" id="cadeaux">
+    <span class="tag">FAITES PLAISIR</span>
+    <h2>Cadeaux personnalisés</h2>
+    <p class="intro">
+        Anniversaires, mariages, surprises et autres événements.
+    </p>
+
+    <div class="gift-icon">🎁</div>
+
+    <a class="button" href="#contact">
+        Demander un cadeau
+    </a>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Une envie particulière ?</h2>
+    <p>
+        Contactez Coumba Flowers & Gifts pour préparer
+        votre commande.
+    </p>
+
+    <a class="button whatsapp"
+       href="https://wa.me/22394214920"
+       target="_blank">
+       Commander sur WhatsApp
+    </a>
+
+    <p>TikTok : @coumba_Sadiya</p>
+    <p>Snapchat : camaracoum2218</p>
+    <p>Téléphone : +223 94 21 49 20</p>
+</section>
+
+</main>
+
+<footer>
+    <h3>Coumba Flowers & Gifts 🌹</h3>
+    <p>Parce que chaque fleur raconte une histoire !</p>
+    <small>© 2026 Coumba Flowers & Gifts</small>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+    </div>
+</section>
+
+<!-- SECTION VIDÉOS -->
+<section class="section" id="videos">
+
+    <span class="tag">NOS CRÉATIONS EN VIDÉO</span>
+
+    <h2>Découvrez nos bouquets en vidéo</h2>
+
+    <p class="intro">
+        Admirez nos véritables créations.
+    </p>
+
+    <div class="video-grid">
+
+        <article class="video-card">
+            <video controls playsinline preload="metadata">
+                <source src="VIDEOS/Beaucoup de fleurs, roses et bouquets de chocolat.mp4" type="video/mp4">
+            </video>
+            <h3>Bouquets de fleurs et chocolat</h3>
+        </article>
+
+        <article class="video-card">
+            <video controls playsinline preload="metadata">
+                <source src="VIDEOS/Bouquet d'argent modèle pour 1k.mp4" type="video/mp4">
+            </video>
+            <h3>Bouquet d'argent 1K</h3>
+        </article>
+
+        <article class="video-card">
+            <video controls playsinline preload="metadata">
+                <source src="VIDEOS/Bouquet d'argent modèle pour 5k.mp4" type="video/mp4">
+            </video>
+            <h3>Bouquet d'argent 5K</h3>
+        </article>
+
+        <article class="video-card">
+            <video controls playsinline preload="metadata">
+                <source src="VIDEOS/Bouquet de fleurs rouges et blancs.mp4" type="video/mp4">
+            </video>
+            <h3>Bouquet rouge et blanc</h3>
+        </article>
+
+    </div>
+
+</section>
